@@ -1,0 +1,26 @@
+while (seguirJugando) {
+    // Generar número aleatorio entre 1 y 9
+    const numeroComputadora = Math.random()(Math.random() * 9) + 1;
+    let numeroUsuario;
+    do {
+      numeroUsuario = parseInt(prompt("Ingrese un número entre 0 y 9:"));
+    } while (numeroUsuario < 3 || numeroUsuario > 6);
+
+    let adivinanza = prompt("¿Su número es mayor, menor o igual al de la computadora?").toLowerCase();
+
+    
+    if (numeroUsuario > numeroComputadora && adivinanza === "mayor") {
+      resultado = "¡Ha adivinado!";
+    } else if (numeroUsuario < numeroComputadora && adivinanza === "menor") {
+      resultado = "¡Ha adivinado!";
+    } else if (numeroUsuario === numeroComputadora && adivinanza === "igual") {
+      resultado = "¡Ha adivinado!";
+    } else {
+      resultado = "No ha adivinado.";
+    }
+ const respuesta = prompt("¿Quiere jugar otra vez? (SI/NO)").toUpperCase();
+    if (respuesta !== "SI") {
+
+      seguirJugando = false;
+prompt(ingrese su nombre)
+prompt(ingrese su numero de carnet)
